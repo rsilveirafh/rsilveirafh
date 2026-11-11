@@ -21,7 +21,7 @@ From 2024 to 2026 I led the development portfolio of the innovation team at [Set
 
 **Energy analytics.** Analysis pipelines over hydro, solar and wind generation data.
 
-**Platform consolidation.** Folding standalone internal systems into one platform. The instructive part was discovering that several modules already had working backends and nobody had migrated, which made it a cutover problem rather than a coding one.
+**Process automation and internal portal.** Twelve internal systems, one for each department, automating processes across the whole company, and a single portal that brings them together with five integrated platforms in one place.
 
 Alongside the products I wrote the team's operating manual: how a requirement gets written, how git is used, how project boards are kept, and what the delivery lifecycle looks like from demand to handover. Most of the gain there came from putting documents that already existed into a defined order.
 
@@ -106,7 +106,7 @@ De 2024 a 2026 liderei o portfólio de desenvolvimento do time de inovação da 
 
 **Analytics de energia.** Pipelines de análise sobre dados de geração hídrica, solar e eólica.
 
-**Consolidação de plataforma.** Absorver sistemas internos avulsos em uma plataforma única. A parte instrutiva foi descobrir que vários módulos já tinham backend pronto e ninguém havia migrado, o que tornou o problema um caso de cutover e não de código.
+**Automação dos processos e portal interno.** Doze sistemas internos, um para cada área, automatizando os processos da empresa inteira, e um portal único que reúne esses sistemas e cinco plataformas integradas num só acesso.
 
 Junto aos produtos, escrevi o manual de operação do time: como um requisito é escrito, como o git é usado, como os boards de projeto são mantidos e qual é o ciclo de vida da entrega, da demanda ao repasse. O ganho maior veio de colocar em ordem definida documentos que já existiam.
 
