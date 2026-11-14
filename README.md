@@ -1,4 +1,4 @@
-# Ricardo Silveira
+# Ricardo Rodrigues
 
 Biologist (PhD), data scientist and developer. For a decade I asked questions of biological data: phylogeography, herpetology, population genomics. Today I build the systems that turn environmental and field data into something a team can act on.
 
