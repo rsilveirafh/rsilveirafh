@@ -139,7 +139,7 @@ Em todos esses trabalhos eu procurei a mesma coisa: o que as pessoas repetiam à
 
 Doutorado e mestrado em Zoologia pela UFPB, em herpetologia, filogenética e filogeografia, principalmente de serpentes. Depois, dois pós-doutorados: UNEMAT, de 2018 a 2019, em ecologia vegetal e traços funcionais, e UFRN junto ao PPBio, de 2022 a 2023, em biodiversidade e bioinformática. Licenciatura em Ciências Biológicas pela UEFS.
 
-Quinze artigos em periódicos e um aceito em 2026, entre eles dois na *Science*, de 2023 e 2024, e um na *Molecular Ecology*. Lista completa no [Lattes](http://lattes.cnpq.br/6028156427352678).
+Dezesseis artigos em periódicos, entre eles dois na *Science*, de 2023 e 2024, e um na *Molecular Ecology*. Lista completa no [Lattes](http://lattes.cnpq.br/6028156427352678).
 
 </details>
 
